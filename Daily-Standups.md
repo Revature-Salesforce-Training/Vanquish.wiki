@@ -16,7 +16,7 @@ another team member:
 
 1/20/2022
 Taino - 
-I worked on: JS Exercises and VS extensions updates
+I worked on: JS Exercises and VS extensions updates /n
 I'm working on: Reviewing the week's content and Trailhead
 Roadblocks
 
