@@ -22,8 +22,8 @@ Roadblocks
 
 Mohammed - 
 I worked on: Reviewing content
-I'm working on: Reviewing content
-Roadblocks:
+I'm working on: Reviewing content and Starting the project
+Roadblocks: Managing work flow
 
 Gabriela - 
 I worked on: Reviewing content 
