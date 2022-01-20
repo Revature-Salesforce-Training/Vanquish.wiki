@@ -16,7 +16,7 @@ another team member:
 
 1/20/2022
 Taino - 
-I worked on: 
+I worked on: JS Exercises
 I'm working on:
 Roadblocks
 
