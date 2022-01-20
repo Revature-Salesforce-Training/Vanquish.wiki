@@ -31,7 +31,7 @@ I'm working on: Reviewing github and content
 Roadblocks: Experience
 
 Michael - 
-I worked on: Installed SF CL tools. Started on Trailhead
+I worked on: Installed SF CLI tools. Started on Trailhead
 I'm working on: Trailhead
 Roadblocks:
 
