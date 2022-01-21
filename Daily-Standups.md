@@ -51,3 +51,35 @@ I worked on: Github and bash info and review. <br>
 I'm working on: HTML exercises. <br>
 Roadblocks:
 
+------
+### 1/21/2022
+------
+##### Taino - 
+Worked On: Challenege and Reading. <br>
+Working: Increasing understanding of the language. <br>
+Roadblocks: Learning curve and understanding differences.
+
+##### Mohammed - 
+Worked On: Reading the document. <br>
+Working On: Finishing challenge. <br>
+Roadblocks: Shallow understanding.
+
+#### Gabriela - 
+Worked On: On the challenge. <br>
+Working: Understanding the LWC concepts more thoroughly. <br>
+Roadblocks: Challenging and new. Also issues with npm and issues with the terminal. Encountering errors. Issue with the for loop.
+
+#### Michael - 
+Worked On: Got badges. Finished challenge. <br>
+Working: Getting more badges. <br>
+Roadblocks: Issues with the quality of life experience.
+
+#### Marty - 
+
+
+#### Harini - 
+Worked On: Catching up on HTML. <br>
+Working: LWC components. <br>
+Roadblocks: Nothing.
+
+
