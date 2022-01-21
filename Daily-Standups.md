@@ -55,7 +55,7 @@ Roadblocks:
 ### 1/21/2022
 ------
 ##### Taino - 
-Worked On: Challenege and Reading. <br>
+Worked On: Challenge and Reading. <br>
 Working: Increasing understanding of the language. <br>
 Roadblocks: Learning curve and understanding differences.
 
@@ -72,7 +72,7 @@ Roadblocks: Challenging and new. Also issues with npm and issues with the termin
 #### Michael - 
 Worked On: Got badges. Finished challenge. <br>
 Working: Getting more badges. <br>
-Roadblocks: Issues with the quality of life experience.
+Roadblocks: Issues with the quality of life experience with LWC.
 
 #### Marty - 
 
