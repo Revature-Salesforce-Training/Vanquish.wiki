@@ -75,7 +75,9 @@ Working: Getting more badges. <br>
 Roadblocks: Issues with the quality of life experience with LWC.
 
 #### Marty - 
-
+Worked On: Got first badge. Worked on Coding Challenge. <br>
+Working on: Finishing Challenge. <br>
+Roadblocks: New concepts with LWC and relearning HTML/JS at same time.
 
 #### Harini - 
 Worked On: Catching up on HTML. <br>
