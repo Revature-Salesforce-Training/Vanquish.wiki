@@ -84,4 +84,36 @@ Worked On: Catching up on HTML. <br>
 Working: LWC components. <br>
 Roadblocks: Nothing.
 
+------
+### 1/24/2022
+------
+##### Taino - 
+Worked On: Created components played with code.
+Working On: Study more on the terminology for QC. Combo of coding and studying documentation.
+Roadblocks: SDLS
+
+##### Mohammed - 
+Worked On: Studying documentation.
+Working On: Studying documentation and concepts.
+Roadblocks: Digestion of information.
+
+#### Gabriela - 
+Worked On: Started Trailhead. Studied documentation.
+Working On: Studying documentation in prep for QC. 
+Roadblocks: None
+
+#### Michael - 
+Worked On: Worked on Trailhead and personal project (JS and HTML)
+Working On: Studying for QC.
+Roadblocks: None
+
+#### Marty - 
+Worked On: Studying documentation.
+Working On: Studying for QC and working on Trailhead.
+Roadblocks: New concepts.
+
+#### Harini - 
+Worked On: Started work on challenge. Studying documentation.
+Working On: Studying for QC.
+Roadblocks: None
 
