@@ -88,32 +88,32 @@ Roadblocks: Nothing.
 ### 1/24/2022
 ------
 ##### Taino - 
-Worked On: Created components played with code.
-Working On: Study more on the terminology for QC. Combo of coding and studying documentation.
+Worked On: Created components played with code. <br>
+Working On: Study more on the terminology for QC. Combo of coding and studying documentation. <br>
 Roadblocks: SDLS
 
 ##### Mohammed - 
-Worked On: Studying documentation.
-Working On: Studying documentation and concepts.
+Worked On: Studying documentation. <br>
+Working On: Studying documentation and concepts. <br>
 Roadblocks: Digestion of information.
 
 #### Gabriela - 
-Worked On: Started Trailhead. Studied documentation.
-Working On: Studying documentation in prep for QC. 
+Worked On: Started Trailhead. Studied documentation. <br>
+Working On: Studying documentation in prep for QC. <br>
 Roadblocks: None
 
 #### Michael - 
-Worked On: Worked on Trailhead and personal project (JS and HTML)
-Working On: Studying for QC.
+Worked On: Worked on Trailhead and personal project (JS and HTML) <br>
+Working On: Studying for QC. <br>
 Roadblocks: None
 
 #### Marty - 
-Worked On: Studying documentation.
-Working On: Studying for QC and working on Trailhead.
+Worked On: Studying documentation. <br>
+Working On: Studying for QC and working on Trailhead. <br>
 Roadblocks: New concepts.
 
 #### Harini - 
-Worked On: Started work on challenge. Studying documentation.
-Working On: Studying for QC.
+Worked On: Started work on challenge. Studying documentation. <br>
+Working On: Studying for QC. <br>
 Roadblocks: None
 
