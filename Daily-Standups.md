@@ -141,8 +141,8 @@ Working On: Project 0.<br>
 Roadblocks: CSS.
 
 #### Marty - 
-Worked On: <br>
-Working On: <br>
+Worked On: Project 0 and studying for QC<br>
+Working On: Project 0<br>
 Roadblocks: 
 
 #### Harini - 
