@@ -117,3 +117,36 @@ Worked On: Started work on challenge. Studying documentation. <br>
 Working On: Studying for QC. <br>
 Roadblocks: None
 
+------
+### 1/25/2022
+------
+##### Taino - 
+Worked On: Getting ready for QC. <br>
+Working On: Project 0. <br>
+Roadblocks: None.
+
+##### Mohammed - 
+Worked On: Studying. <br>
+Working On: Studying. <br>
+Roadblocks: None.
+
+#### Gabriela - 
+Worked On: Getting ready for QC. <br>
+Working On: Getting ready for QC. <br>
+Roadblocks: Anxious.
+
+#### Michael - 
+Worked On: Project 0. <br>
+Working On: Project 0.<br>
+Roadblocks: CSS.
+
+#### Marty - 
+Worked On: <br>
+Working On: <br>
+Roadblocks: 
+
+#### Harini - 
+Worked On: Studying.<br>
+Working On: Preparing for JavaScript concept.. <br>
+Roadblocks: Nothing.
+
