@@ -150,3 +150,36 @@ Worked On: Studying.<br>
 Working On: Preparing for JavaScript concept.. <br>
 Roadblocks: Nothing.
 
+------
+### 1/26/2022
+------
+##### Taino - 
+Worked On: Working on Project 0. <br>
+Working On: Project 0. <br>
+Roadblocks: Bad naming convention issue. Started project from scratch. 
+
+##### Mohammed - 
+Worked On: Worked on ERD <br>
+Working On: Worked on ERD <br>
+Roadblocks: None.
+
+#### Gabriela - 
+Worked On:  <br>
+Working On: <br>
+Roadblocks: 
+
+#### Michael - 
+Worked On: Reworking ERD to match Salesforce system <br>
+Working On: Reworking ERD to match Salesforce system <br>
+Roadblocks: None.
+
+#### Marty - 
+Worked On: Project 0 and studying curriculum<br>
+Working On: Project 0 and studying curriculum<br>
+Roadblocks: Figuring out 
+
+#### Harini - 
+Worked On: Working on Project 0 and studying JavaScript concepts.<br>
+Working On: Working on Project 0 and studying JavaScript concepts. <br>
+Roadblocks: Nothing.
+
