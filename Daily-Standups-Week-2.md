@@ -96,3 +96,36 @@ Roadblocks: Figuring out
 Worked On: Working on Project 0 and studying JavaScript concepts.<br>
 Working On: Working on Project 0 and studying JavaScript concepts. <br>
 Roadblocks: Nothing.
+
+------
+### 1/27/2022
+------
+##### Taino - 
+Worked On: Going over security. Trailhead playground.<br>
+Working On: Trailhead playground. Security.<br>
+Roadblocks: None
+
+##### Mohammed - 
+Worked On: Project 0<br>
+Working On: Project 0 and reading documentation in curriculum. <br>
+Roadblocks: Prioritizing 
+
+#### Gabriela - 
+Worked On: ERD and Project 0.<br>
+Working On: Studying curriculum and ERD/Project 0.<br>
+Roadblocks: CSS Rules
+
+#### Michael - 
+Worked On: Project 0<br>
+Working On: Project 0<br>
+Roadblocks: Getting Apex to execute on dev console using Firefox.
+
+#### Marty - 
+Worked On: ERD and studying curriculum<br>
+Working On: ERD and studying curriculum<br>
+Roadblocks: None. 
+
+#### Harini - 
+Worked On: Completed ERD<br>
+Working On: Project 0<br>
+Roadblocks: None
