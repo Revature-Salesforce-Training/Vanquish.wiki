@@ -129,3 +129,31 @@ Roadblocks: None.
 Worked On: Completed ERD<br>
 Working On: Project 0<br>
 Roadblocks: None
+
+------
+### 1/28/2022
+------
+##### Taino - 
+Worked On: Project 0 and reviewing notes. Mainly security.<br>
+Working On: Project 0 and reviewing notes. Mainly security.<br>
+Roadblocks: Shadow DOM.
+
+##### Mohammed - 
+Worked On: Project 0 and studying.<br>
+Working On: Project 0 and studying notes.<br>
+Roadblocks: Keeping focus.
+
+#### Gabriela - 
+Worked On: Reviewing notes<br>
+Working On: Project 0<br>
+Roadblocks: Issues with rendering img.
+
+#### Marty - 
+Worked On: Reviewing notes.<br>
+Working On: Project 0 and finished ERD.<br>
+Roadblocks: JavaScript issues.
+
+#### Harini - 
+Worked On: Project 0<br>
+Working On: Project 0<br>
+Roadblocks: None.
