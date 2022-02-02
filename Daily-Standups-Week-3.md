@@ -57,3 +57,31 @@ Roadblocks: none  .
 Worked On: Prepping for QC and working on P0 <br>
 Working On: Getting ready for QC <br>
 Roadblocks: None
+
+------
+### 2/02/2022
+------
+##### Taino - 
+Worked On: P0 and studying Process Automation  <br>
+Working On: Process Automation <br>
+Roadblocks: none.
+
+##### Mohammed - 
+Worked On: Working on Trailhead ex. Working on P0 <br>
+Working On: Trailhead and P0 <br>
+Roadblocks: none.
+
+#### Gabriela - 
+Worked On: Working on Ex. challenge. Studying the content <br>
+Working On: P0 <br>
+Roadblocks: none.
+
+#### Marty - 
+Worked On: Challenge for the module and Trailhead. <br>
+Working On: P0 and Trailhead  <br>
+Roadblocks: none. 
+
+#### Harini - 
+Worked On: None <br>
+Working On: Flows and P0 <br>
+Roadblocks: none.
