@@ -85,3 +85,31 @@ Roadblocks: none.
 Worked On: None <br>
 Working On: Flows and P0 <br>
 Roadblocks: none.
+
+------
+### 2/03/2022
+------
+##### Taino - 
+Worked On:  Studied the weeks content <br>
+Working On: Studying content and P0 <br>
+Roadblocks: none
+
+##### Mohammed - 
+Worked On: Going through videos and noted <br>
+Working On: P0 <br>
+Roadblocks: Maintain focus.
+
+#### Gabriela - 
+Worked On: P0 <br>
+Working On: P0 <br>
+Roadblocks:  not familiar with CSS, ex - Flexbox
+
+#### Marty - 
+Worked On: Trailhead and P0  <br>
+Working On: P0 and study the Process automation <br>
+Roadblocks: none
+
+#### Harini - 
+Worked On: P0 and trailhead modules <br>
+Working On: P0 and trailhead modules <br>
+Roadblocks: none
