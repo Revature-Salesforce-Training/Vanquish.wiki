@@ -113,3 +113,31 @@ Roadblocks: none
 Worked On: P0 and trailhead modules <br>
 Working On: P0 and trailhead modules <br>
 Roadblocks: none
+
+------
+### 2/04/2022
+------
+##### Taino - 
+Worked On: P0 <br>
+Working On: P0 and studying the week's content <br>
+Roadblocks: none
+
+##### Mohammed - 
+Worked On: reviewing the notes and P0 <br>
+Working On: P0 <br>
+Roadblocks: None.
+
+#### Gabriela - 
+Worked On: P0 parts 2 & 3 <br>
+Working On: P0 <br>
+Roadblocks: none
+
+#### Marty - 
+Worked On: reviewing the notes and P0   <br>
+Working On: P0 <br>
+Roadblocks: none
+
+#### Harini - 
+Worked On: Trailhead and P0 <br>
+Working On: P0 <br>
+Roadblocks: none
