@@ -2,30 +2,30 @@
 
 **Taino:**
 
-Worked On - Project 0 and studying the content for quiz
-Working On - Project 0
+Worked On - Project 0 and studying the content for quiz <br>
+Working On - Project 0 <br>
 Roadblocks - None
 
 **Gabriela:**
 
-Worked On - Project 0 and studying the content for quiz
-Working On - Project 0 - Part 2 and Part 3
+Worked On - Project 0 and studying the content for quiz <br>
+Working On - Project 0 - Part 2 and Part 3 <br>
 Roadblocks - Issue with one of the flows (Account ID is not recognized)
 
 **Harini:**
 
-Worked On - Project 0 (Part 1 and Part 2)
-Working On - PPT for Project 0 and QC preparation
+Worked On - Project 0 (Part 1 and Part 2) <br>
+Working On - PPT for Project 0 and QC preparation <br>
 Roadblocks - None
 
 **Mohammed:**
 
-Worked On - Project 0 and reviewing the notes
-Working On - Part and Part 3 of Project 0
+Worked On - Project 0 and reviewing the notes <br>
+Working On - Part and Part 3 of Project 0 <br>
 Roadblocks - None
 
 **Marty:**
 
-Worked On - Project 0 and Trailhead
-Working On - Project 0 and Trailhead
+Worked On - Project 0 and Trailhead <br>
+Working On - Project 0 and Trailhead <br>
 Roadblocks - None
