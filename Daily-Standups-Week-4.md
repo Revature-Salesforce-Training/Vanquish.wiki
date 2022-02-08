@@ -30,7 +30,7 @@ Worked On - Project 0 and Trailhead <br>
 Working On - Project 0 and Trailhead <br>
 Roadblocks - None
 
-**## 08/02/2022**
+## **08/02/2022**
 
 **Taino:**
 
