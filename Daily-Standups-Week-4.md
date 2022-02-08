@@ -1,4 +1,4 @@
-# **02/07/2022**
+## **02/07/2022**
 
 **Taino:**
 
@@ -28,4 +28,36 @@ Roadblocks - None
 
 Worked On - Project 0 and Trailhead <br>
 Working On - Project 0 and Trailhead <br>
+Roadblocks - None
+
+**## 08/02/2022**
+
+**Taino:**
+
+Worked On - Project 0 <br>
+Working On - Project 0 <br>
+Roadblocks - None
+
+**Gabriela:**
+
+Worked On - Project 0 <br>
+Working On - Project 0 <br>
+Roadblocks - None
+
+**Harini:**
+
+Worked On - Project 0 <br>
+Working On - Project 0 <br>
+Roadblocks - Emails are not triggering from the org.
+
+**Mohammed:**
+
+Worked On - Project 0 <br>
+Working On - Project 0 <br>
+Roadblocks - None
+
+**Marty:**
+
+Worked On - Project 0 <br>
+Working On - Project 0 <br>
 Roadblocks - None
