@@ -61,3 +61,35 @@ Roadblocks - None
 Worked On - Project 0 <br>
 Working On - Project 0 <br>
 Roadblocks - None
+
+## **09/02/2022**
+
+**Taino:**
+
+Worked On - Project 0 <br>
+Working On - APEX preparation <br>
+Roadblocks - None
+
+**Gabriela:**
+
+Worked On - Project 0 <br>
+Working On - Preparation of Week 4 content <br>
+Roadblocks - None
+
+**Harini:**
+
+Worked On - Project 0 <br>
+Working On - APEX preparation <br>
+Roadblocks - Emails are not triggering from the org for Project 0.
+
+**Mohammed:**
+
+Worked On - Project 0 <br>
+Working On - Reviewing the Week - 4 content <br>
+Roadblocks - None
+
+**Marty:**
+
+Worked On - Project 0 <br>
+Working On - Week 4 content preparation <br>
+Roadblocks - None
