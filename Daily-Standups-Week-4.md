@@ -93,3 +93,35 @@ Roadblocks - None
 Worked On - Project 0 <br>
 Working On - Week 4 content preparation <br>
 Roadblocks - None
+-------------------
+## **02/10/2022**
+
+**Taino:**
+
+Worked On - Reviewing the content for Week - 4 <br>
+Working On - Week 4 content preparation <br>
+Roadblocks - None
+
+**Gabriela:**
+
+Worked On - Reviewing the content for Week - 4 <br>
+Working On - Week 4 content preparation <br>
+Roadblocks - None
+
+**Harini:**
+
+Worked On - Reviewing the content for Week - 4 <br>
+Working On - Week 4 content preparation <br>
+Roadblocks - 
+
+**Mohammed:**
+
+Worked On - Reviewing the content for Week - 4 <br>
+Working On - Week 4 content preparation <br>
+Roadblocks - None
+
+**Marty:**
+
+Worked On - Reviewing the content for Week - 4 <br>
+Working On - Trailhead Preparation and getting ready for admin exam. Week 4 content preparation <br>
+Roadblocks - Finding out the methods for the challenges posted by ethan
