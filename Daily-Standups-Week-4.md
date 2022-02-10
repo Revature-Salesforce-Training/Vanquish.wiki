@@ -30,6 +30,8 @@ Worked On - Project 0 and Trailhead <br>
 Working On - Project 0 and Trailhead <br>
 Roadblocks - None
 
+-----------
+
 ## **02/08/2022**
 
 **Taino:**
@@ -62,6 +64,8 @@ Worked On - Project 0 <br>
 Working On - Project 0 <br>
 Roadblocks - None
 
+-----------
+
 ## **02/09/2022**
 
 **Taino:**
@@ -93,7 +97,9 @@ Roadblocks - None
 Worked On - Project 0 <br>
 Working On - Week 4 content preparation <br>
 Roadblocks - None
--------------------
+
+-----------
+
 ## **02/10/2022**
 
 **Taino:**
