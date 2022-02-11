@@ -131,3 +131,40 @@ Roadblocks - None
 Worked On - Reviewing the content for Week - 4 <br>
 Working On - Trailhead Preparation and getting ready for admin exam. Week 4 content preparation <br>
 Roadblocks - Finding out the methods for the challenges posted by ethan
+
+-----------
+
+## **02/11/2022**
+
+**Taino:**
+
+Worked On - Reviewing the content for Week - 4 <br>
+Working On - Admin certification preparation <br>
+Roadblocks - None
+
+**Gabriela:**
+
+Worked On - Studying the content for Week - 4 <br>
+Working On - Practice Admin Exam <br>
+Roadblocks - None
+
+**Harini:**
+
+Worked On - Trailhead modules <br>
+Working On - Studying the Week 4 content <br>
+Roadblocks - 
+
+**Mohammed:**
+
+Worked On - Reviewing the content for Week - 4 <br>
+Working On - Reviewing the content for Week 4  <br>
+Roadblocks - None
+
+**Marty:**
+
+Worked On - Trailhead Preparation and practice exam for admin <br>
+Working On - Trailhead Preparation and getting ready for admin exam <br>
+Roadblocks - None
+
+-----------
+
