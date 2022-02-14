@@ -21,7 +21,7 @@ What I did well on: <br>
 What I need to improve on: <br>
 
 Martin Luna II: <br>
-What I did well on: <br>
-What I need to improve on: <br>
+What I did well on: Making sure all requirements were implemented.<br>
+What I need to improve on: Front end development and showing the implementations working vs showing the work behind them.<br>
 
 As A Group:
