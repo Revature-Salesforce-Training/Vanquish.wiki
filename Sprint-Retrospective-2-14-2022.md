@@ -17,8 +17,8 @@ What I did well on: The front-end design of P0 and the structure of my PPT. <br>
 What I need to improve on: The administration side of Salesforce. <br>
 
 Harini Aineri Narendra: <br>
-What I did well on: <br>
-What I need to improve on: <br>
+What I did well on: The salesforce admin functionality. <br>
+What I need to improve on: Development work for the Project-0.<br>
 
 Martin Luna II: <br>
 What I did well on: Making sure all requirements were implemented.<br>
