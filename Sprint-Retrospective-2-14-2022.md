@@ -14,7 +14,7 @@ What I need to improve on: <br>
 
 Taino Dominguez: <br>
 What I did well on: The front-end design of P0 and the structure of my PPT. <br>
-What I need to improve on: The administration side of Salesforce and balancing trying to pass the Admin cert and retain new concepts. <br>
+What I need to improve on: The administration side of Salesforce. <br>
 
 Harini Aineri Narendra: <br>
 What I did well on: <br>
