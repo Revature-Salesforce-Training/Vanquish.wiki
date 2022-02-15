@@ -12,7 +12,7 @@ Roadblocks - None
 
 Worked On - Getting ready for Exam. <br>
 Working On -  Getting ready for the certification test. <br>
-Roadblocks - Time Constraintsm
+Roadblocks - Time Constraints
 
 **Harini:**
 
@@ -23,7 +23,7 @@ Roadblocks - Nonem
 
 **Marty:**
 
-Worked On - Studying for certification exam and quizzesm <br>
+Worked On - Studying for certification exam and quizzes. <br>
 Working On - Admin exam and QC.  <br>
 Roadblocks - None.
 
@@ -32,4 +32,39 @@ Roadblocks - None.
 Worked On - Learning content. <br>
 Working On - Start studying for the Admin certification.  <br>
 Roadblocks - None
+
+## **02/15/2022**
+
+**Taino:**
+
+Worked On -  <br>
+Working On -   <br>
+Roadblocks - None
+
+**Gabriela:**
+
+Worked On - Studying for the QC.<br>
+Working On - Studying for the certification.<br>
+Roadblocks - Time. 
+
+**Harini:**
+
+Worked On - Studying for the QC and getting development org ready.<br>
+Working On - QC Prep and more work to be done for Project 1.<br>
+Roadblocks - Time Constraints.
+
+
+**Marty:**
+
+Worked On - Studying for the QC and certification.<br>
+Working On - Working on Trailheads and Project 1.<br>
+Roadblocks - Time Constraints.
+
+**Mohammed:**
+
+Worked On - Studying QC<br>
+Working On -  Trailhead, Project 1, Reviewing Content.<br>
+Roadblocks - Maintaining Priorities.
+
+
 
