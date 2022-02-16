@@ -66,5 +66,37 @@ Worked On - Studying QC<br>
 Working On -  Trailhead, Project 1, Reviewing Content.<br>
 Roadblocks - Maintaining Priorities.
 
+## **02/16/2022**
+
+**Taino:**
+
+Worked On - Apex <br>
+Working On - Apex and Project 1 Front End.<br>
+Roadblocks - None
+
+**Gabriela:**
+
+Worked On - Project 1.<br>
+Working On - Project 1, Creating Triggers, Certification.<br>
+Roadblocks - Time. 
+
+**Harini:**
+
+Worked On - Understanding content, Project 1: Object and Field Creation.<br>
+Working On -  Understanding content, Project 1.<br>
+Roadblocks - Time Constraints.
+
+
+**Marty:**
+
+Worked On - Studying for the certification.<br>
+Working On - Studying for the certification and project 1.<br>
+Roadblocks - Time Constraints.
+
+**Mohammed:**
+
+Worked On - Learning content.<br>
+Working On - Project 1, Reviewing Content.<br>
+Roadblocks - Large workload and managing time.
 
 
