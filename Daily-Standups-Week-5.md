@@ -18,19 +18,19 @@ Roadblocks - Time Constraints
 
 Worked On - Preparing for the QC and Exam.<br>
 Working On - Preparing for the QC and Exam.<br>
-Roadblocks - Nonem
+Roadblocks - None.
 
 
 **Marty:**
 
 Worked On - Studying for certification exam and quizzes. <br>
-Working On - Admin exam and QC.  <br>
+Working On - Admin exam and QC.<br>
 Roadblocks - None.
 
 **Mohammed:**
 
 Worked On - Learning content. <br>
-Working On - Start studying for the Admin certification.  <br>
+Working On - Start studying for the Admin certification.<br>
 Roadblocks - None
 
 ## **02/15/2022**
