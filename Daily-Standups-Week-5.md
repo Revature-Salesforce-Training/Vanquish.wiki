@@ -103,34 +103,34 @@ Roadblocks - Large workload and managing time.
 
 **Taino:**
 
-Worked On -  <br>
-Working On - <br>
-Roadblocks - 
+Worked On - LWC, testing, and project 1.<br>
+Working On - Project, content, certification content.<br>
+Roadblocks - Meeting the requirements of the projects. 
 
 **Gabriela:**
 
-Worked On - <br>
-Working On - <br>
-Roadblocks -  
+Worked On - Working on the certification.<br>
+Working On - Getting ready for the certification.<br>
+Roadblocks - A lot of content. 
 
 **Harini:**
 
-Worked On - <br>
-Working On -  <br>
-Roadblocks - 
+Worked On - Studying week 5 content and doing trailhead modules.<br>
+Working On -  Working on trailhead modules.<br>
+Roadblocks - None.
 
 
 **Marty:**
 
-Worked On - <br>
-Working On - <br>
-Roadblocks - 
+Worked On - Studying for the certification exam.<br>
+Working On - Studying for the certification exam.<br>
+Roadblocks - Time constraints.
 
 **Mohammed:**
 
-Worked On - <br>
-Working On - <br>
-Roadblocks - 
+Worked On - Experience Cloud and Studying for the Certification Exam.<br>
+Working On - Studying for the certification exam.<br>
+Roadblocks - Managing priorities.
 
 ## **02/18/2022**
 
