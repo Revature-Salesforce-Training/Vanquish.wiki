@@ -99,4 +99,70 @@ Worked On - Learning content.<br>
 Working On - Project 1, Reviewing Content.<br>
 Roadblocks - Large workload and managing time.
 
+## **02/17/2022**
+
+**Taino:**
+
+Worked On -  <br>
+Working On - <br>
+Roadblocks - 
+
+**Gabriela:**
+
+Worked On - <br>
+Working On - <br>
+Roadblocks -  
+
+**Harini:**
+
+Worked On - <br>
+Working On -  <br>
+Roadblocks - 
+
+
+**Marty:**
+
+Worked On - <br>
+Working On - <br>
+Roadblocks - 
+
+**Mohammed:**
+
+Worked On - <br>
+Working On - <br>
+Roadblocks - 
+
+## **02/18/2022**
+
+**Taino:**
+
+Worked On - <br>
+Working On - <br>
+Roadblocks - 
+
+**Gabriela:**
+
+Worked On - <br>
+Working On - <br>
+Roadblocks -  
+
+**Harini:**
+
+Worked On - <br>
+Working On - <br>
+Roadblocks - 
+
+
+**Marty:**
+
+Worked On - <br>
+Working On - <br>
+Roadblocks - 
+
+**Mohammed:**
+
+Worked On - <br>
+Working On - <br>
+Roadblocks - 
+
 
