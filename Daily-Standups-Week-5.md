@@ -136,33 +136,33 @@ Roadblocks - Managing priorities.
 
 **Taino:**
 
-Worked On - <br>
-Working On - <br>
-Roadblocks - 
+Worked On - Studying for the certification and working with Apex.<br>
+Working On - Studying for the certification.<br>
+Roadblocks - No roadblocks.
 
 **Gabriela:**
 
-Worked On - <br>
-Working On - <br>
-Roadblocks -  
+Worked On - Studying for the certification.<br>
+Working On - Studying for the certification.<br>
+Roadblocks -  Encountering things that was not expected.
 
 **Harini:**
 
-Worked On - <br>
-Working On - <br>
-Roadblocks - 
+Worked On - Looking into the week's content.<br>
+Working On - Understandings the week's content.<br>
+Roadblocks - None.
 
 
 **Marty:**
 
-Worked On - <br>
-Working On - <br>
-Roadblocks - 
+Worked On - Studying for the certification, and increasing familiarization with the week's content.<br>
+Working On - Studying for the certification and increasing understanding of lwc package development.<br>
+Roadblocks - None
 
 **Mohammed:**
 
-Worked On - <br>
-Working On - <br>
-Roadblocks - 
+Worked On - Studying for certifications.<br>
+Working On - Studying for certifications.<br>
+Roadblocks - None.
 
 
