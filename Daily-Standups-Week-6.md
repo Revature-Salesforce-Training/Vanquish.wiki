@@ -6,7 +6,7 @@ Roadblocks - None.
 
 Gabriela:
 
-Worked On - Getting ready for Exam.
+Worked On - Getting ready for ADM and quizzes.
 Working On - Try to implement new content. Working on P1.
 Roadblocks - Time Constraints.
 
@@ -24,6 +24,6 @@ Roadblocks - None.
 
 Mohammed:
 
-Worked On - ADM, Learning new content.
+Worked On - Getting ready for ADM, Learning new content.
 Working On - How to implement the new content and focus on P1.
 Roadblocks - None
