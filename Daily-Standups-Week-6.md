@@ -45,9 +45,9 @@ Roadblocks - Time Constraints.
 
 Harini:
 
-Worked On - 
-Working On -
-Roadblocks - 
+Worked On - Trailhead modules related to Project 1
+Working On - Project 1
+Roadblocks - None
 
 Marty:
 
