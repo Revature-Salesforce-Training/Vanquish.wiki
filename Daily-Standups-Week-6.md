@@ -39,9 +39,9 @@ Roadblocks - Some configurations with Org.
 
 Gabriela:
 
-Worked On - Getting ready for QC.
-Working On - Working on P1.
-Roadblocks - Time Constraints.
+Worked On - Worked on P1.
+Working On - Working on P1 and getting ready for ADM (second attempt).
+Roadblocks - Syntax with class.
 
 Harini:
 
@@ -59,4 +59,36 @@ Mohammed:
 
 Worked On - Getting ready for QC.
 Working On - Working on a couple of trailhead.
+Roadblocks - None
+
+**02/23/2022**
+
+Taino:
+
+Worked On - Worked on P1.
+Working On - Working on P1.
+Roadblocks - None.
+
+Gabriela:
+
+Worked On - Worked on P1.
+Working On - Working on P1.
+Roadblocks - None.
+
+Harini:
+
+Worked On - Worked on P1.
+Working On - Working on P1.
+Roadblocks - None
+
+Marty:
+
+Worked On - Worked on trailhead and checked the new content.
+Working On - Working on P1 and getting ready for PD1. 
+Roadblocks - None.
+
+Mohammed:
+
+Worked On - Worked on trailhead.
+Working On - Working on P1.
 Roadblocks - None
