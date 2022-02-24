@@ -92,3 +92,35 @@ Mohammed:
 Worked On - Worked on trailhead.
 Working On - Working on P1.
 Roadblocks - None
+
+**02/24/2022**
+
+Taino:
+
+Worked On - Worked on P1.
+Working On - Working on P1.
+Roadblocks - Experience Cloud implementation.
+
+Gabriela:
+
+Worked On - Worked on P1.
+Working On - Working on P1.
+Roadblocks - Experience Cloud implementation.
+
+Harini:
+
+Worked On - Worked on P1.
+Working On - Working on P1.
+Roadblocks - None.
+
+Marty:
+
+Worked On - Worked on P1.
+Working On - Working on P1. 
+Roadblocks - None.
+
+Mohammed:
+
+Worked On - Worked on P1.
+Working On - Working on P1.
+Roadblocks - Sales Cloud implementation.
