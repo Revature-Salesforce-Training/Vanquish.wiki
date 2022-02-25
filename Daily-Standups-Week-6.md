@@ -124,3 +124,35 @@ Mohammed:
 Worked On - Worked on P1.
 Working On - Working on P1.
 Roadblocks - Sales Cloud implementation.
+
+**02/25/2022**
+
+Taino:
+
+Worked On - Worked on P1.
+Working On - Working on P1.
+Roadblocks - None.
+
+Gabriela:
+
+Worked On - Worked on P1.
+Working On - Working on P1.
+Roadblocks - None.
+
+Harini:
+
+Worked On - Worked on P1.
+Working On - Working on P1.
+Roadblocks - None.
+
+Marty:
+
+Worked On - Worked on P1.
+Working On - Working on P1. 
+Roadblocks - None.
+
+Mohammed:
+
+Worked On - Worked on P1.
+Working On - Working on P1.
+Roadblocks - None.
