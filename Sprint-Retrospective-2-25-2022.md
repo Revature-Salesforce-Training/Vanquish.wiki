@@ -1,1 +1,21 @@
-Gabriela
+Mohammed Azad:
+What I did well on: 
+What I need to improve on: 
+
+Gabriela Conrado:
+What I did well on: Make sure that all the requirements were fulfilled.
+What I need to improve on: The presentation needs to be effectively organized and with anticipation. 
+
+Taino Dominguez:
+What I did well on: 
+What I need to improve on: 
+
+Harini Aineri Narendra:
+What I did well on: 
+What I need to improve on: 
+
+Martin Luna II:
+What I did well on:
+What I need to improve on: 
+
+As A Group:
