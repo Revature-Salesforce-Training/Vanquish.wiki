@@ -1,5 +1,5 @@
 #  Daily Standup 2/28/2022
-Taino -
+Taino - <br>
 I worked on: Getting ready for Admin cert retake. <br>
 I'm working on: QC <br>
 Roadblocks: None <br>
@@ -14,12 +14,12 @@ I worked on: Studying for Admin exam retake. Studying for quizzes. <br>
 I'm working on: QC <br>
 Roadblocks: Prioritizing. Time constraints. <br>
 
-Marty -
-I worked on: Studying for Admin Exam retake
-I'm working on: QC
-Roadblocks: None
+Marty - <br>
+I worked on: Studying for Admin Exam retake <br>
+I'm working on: QC <br>
+Roadblocks: None <br>
 
-Harini -
-I worked on: Week 6 content 
-I'm working on: QC prep
-Roadblocks: None
+Harini - <br>
+I worked on: Week 6 content <br>
+I'm working on: QC prep <br>
+Roadblocks: None <br>
