@@ -20,4 +20,4 @@ What I need to improve on: Fully fleshing out methods needed for functionality a
 
 As A Group: <br>
 What we did well: Working together as a group. <br>
-What we have to improve on: Procrastination and unable to deal with the content.
+What we have to improve on: Difficulty on the content and timing in finishing objectives.
