@@ -10,9 +10,9 @@ Taino Dominguez:
 What I did well on: Working with the objects from within VS Code <br/>
 What I need to improve on: Working with Cloud Experience 
 
-Harini Aineri Narendra:
-What I did well on: 
-What I need to improve on: 
+Harini Aineri Narendra: 
+What I did well on: Making sure the declarative part is made ready as per the requirement <br/>
+What I need to improve on: Use of Apex Classes as per the requirement.
 
 Martin Luna II: <br>
 What I did well on: Developing a cohesive component that worked as needed and implementation of apex class and trigger. <br>
