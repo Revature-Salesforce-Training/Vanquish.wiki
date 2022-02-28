@@ -13,8 +13,8 @@ Harini Aineri Narendra:
 What I did well on: 
 What I need to improve on: 
 
-Martin Luna II:
-What I did well on:
-What I need to improve on: 
+Martin Luna II: <br>
+What I did well on: Developing a cohesive component that worked as needed and implementation of apex class and trigger. <br>
+What I need to improve on: Fully fleshing out methods needed for functionality and comments of code. <br>
 
 As A Group:
