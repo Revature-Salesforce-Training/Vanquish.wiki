@@ -27,3 +27,31 @@ I'm working on: QC prep <br>
 Roadblocks: None <br>
 
 -----
+###  Daily Standup 3/1/2022
+-----
+##### Taino -
+I worked on: QC <br>
+I'm working on: P2 and prep for Admin <br>
+Roadblocks: None <br>
+
+##### Mohammed -
+I worked on: QC, P2, New Material <br>
+I'm working on: New Material, P2 <br>
+Roadblocks: None <br>
+
+##### Gabriela -
+I worked on: QC and Admin <br>
+I'm working on: P2 and prep for Admin <br>
+Roadblocks: Time management and prioritizing <br>
+
+##### Marty -
+I worked on: P2, QC, Admin Exam, New Material <br>
+I'm working on: P2, Admin, New Material <br>
+Roadblocks: None <br>
+
+##### Harini -
+I worked on: QC prep <br>
+I'm working on: P2 <br>
+Roadblocks: Finalizing objects <br>
+
+-----
