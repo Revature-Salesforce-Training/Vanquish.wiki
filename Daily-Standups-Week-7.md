@@ -55,3 +55,31 @@ I'm working on: P2 <br>
 Roadblocks: Finalizing objects <br>
 
 -----
+###  Daily Standup 3/2/2022
+-----
+##### Taino -
+I worked on: <br>
+I'm working on: <br>
+Roadblocks: <br>
+
+##### Mohammed -
+I worked on: <br>
+I'm working on: <br>
+Roadblocks: <br>
+
+##### Gabriela -
+I worked on: <br>
+I'm working on: <br>
+Roadblocks: <br>
+
+##### Marty -
+I worked on: <br>
+I'm working on: <br>
+Roadblocks: <br>
+
+##### Harini -
+I worked on: <br>
+I'm working on: <br>
+Roadblocks: <br>
+
+-----
