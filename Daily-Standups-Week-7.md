@@ -58,28 +58,28 @@ Roadblocks: Finalizing objects <br>
 ###  Daily Standup 3/2/2022
 -----
 ##### Taino -
-I worked on: <br>
-I'm working on: <br>
-Roadblocks: <br>
+I worked on: Worked on Aura <br>
+I'm working on: Working on Aura<br>
+Roadblocks: The ADM <br>
 
 ##### Mohammed -
-I worked on: <br>
-I'm working on: <br>
-Roadblocks: <br>
+I worked on: Studying for ADM <br>
+I'm working on: Working on P2 and studying for ADM<br>
+Roadblocks: None <br>
 
 ##### Gabriela -
-I worked on: <br>
-I'm working on: <br>
-Roadblocks: <br>
+I worked on: Studying for ADM <br>
+I'm working on: Studying for ADM and P2 <br>
+Roadblocks: Time constraints and priorities <br>
 
 ##### Marty -
-I worked on: <br>
-I'm working on: <br>
-Roadblocks: <br>
+I worked on: Studied ADM and P2 <br>
+I'm working on: P2 and Week 7 <br>
+Roadblocks: None <br>
 
 ##### Harini -
-I worked on: <br>
-I'm working on: <br>
-Roadblocks: <br>
+I worked on: Aura components <br>
+I'm working on: Aura components and P2 <br>
+Roadblocks: None <br>
 
 -----
