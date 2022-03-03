@@ -83,3 +83,31 @@ I'm working on: Aura components and P2 <br>
 Roadblocks: None <br>
 
 -----
+###  Daily Standup 3/3/2022
+-----
+##### Taino -
+I worked on: Aura <br>
+I'm working on: Study for Admin cert <br>
+Roadblocks: None <br>
+
+##### Mohammed -
+I worked on: Study for Admin Cert<br>
+I'm working on: Study for Admin Cert<br>
+Roadblocks: None <br>
+
+##### Gabriela -
+I worked on: Studying for Admin cert and Aura <br>
+I'm working on: Studying for Admin cert <br>
+Roadblocks: None <br>
+
+##### Marty -
+I worked on: Study for Admin and P2 and Aura <br>
+I'm working on: Study for Admin and P2 and Aura <br>
+Roadblocks: None <br>
+
+##### Harini -
+I worked on: <br>
+I'm working on: <br>
+Roadblocks: <br>
+
+-----
