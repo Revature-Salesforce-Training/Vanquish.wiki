@@ -105,9 +105,32 @@ I worked on: Study for Admin and P2 and Aura <br>
 I'm working on: Study for Admin and P2 and Aura <br>
 Roadblocks: None <br>
 
+-----
+###  Daily Standup 3/4/2022
+-----
+##### Taino -
+I worked on: Studying Aura <br>
+I'm working on: Studying Admin cert <br>
+Roadblocks: None <br>
+
+##### Mohammed -
+I worked on: Studying Admin <br>
+I'm working on: Studying Admin <br>
+Roadblocks: None <br>
+
+##### Gabriela -
+I worked on: Studying ADM <br>
+I'm working on: Studying ADM <br>
+Roadblocks: Time constraints <br>
+
+##### Marty -
+I worked on: Studying Admin and Aura <br>
+I'm working on: Studying Admin and Aura<br>
+Roadblocks: None <br>
+
 ##### Harini -
-I worked on: <br>
-I'm working on: <br>
-Roadblocks: <br>
+I worked on: Studying Aura <br>
+I'm working on: Studying Aura <br>
+Roadblocks: None <br>
 
 -----
