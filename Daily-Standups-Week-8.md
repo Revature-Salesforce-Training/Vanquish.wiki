@@ -17,7 +17,7 @@ Working On: P2 <br>
 Roadblocks: time constraints
 
 #### Marty - 
-Worked On:  Studying for the adiminb retake, todays test and P2 <br>
+Worked On:  Studying for the admin retake, todays test and P2 <br>
 Working On: P2 and studying for QC <br>
 Roadblocks: getting Aura component to implement
 
