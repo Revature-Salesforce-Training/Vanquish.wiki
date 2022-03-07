@@ -1,12 +1,12 @@
 ------
 ### 3/07/2022
 ------
-##### Taino - 
+#### Taino - 
 Worked On: Studying for the content <br>
 Working On: P2 <br>
 Roadblocks: None
 
-##### Mohammed - 
+#### Mohammed - 
 Worked On: Studying for the content <br>
 Working On: P2 <br>
 Roadblocks: None.
@@ -20,3 +20,4 @@ Roadblocks: time constraints
 Worked On:  Studying for the adiminb retake, todays test and P2 <br>
 Working On: P2 and studying for QC <br>
 Roadblocks: getting Aura component to implement
+
