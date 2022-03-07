@@ -2,12 +2,12 @@
 ### 3/07/2022
 ------
 #### Taino - 
-Worked On: Studying for the content <br>
+Worked On: Studying the content <br>
 Working On: P2 <br>
 Roadblocks: None
 
 #### Mohammed - 
-Worked On: Studying for the content <br>
+Worked On: Studying the content <br>
 Working On: P2 <br>
 Roadblocks: None.
 
