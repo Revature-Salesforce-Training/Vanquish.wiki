@@ -68,7 +68,7 @@ Working On: P2 and studying for QC <br>
 Roadblocks: getting Aura component to implement
 
 ------
-### 3/11/2022
+### 3/10/2022
 ------
 #### Taino - 
 Worked On: <br>
@@ -90,7 +90,7 @@ Worked On: PokeHackathon <br>
 Working On: Pokehackathon <br>
 Roadblocks: None
 
-### 3/10/2022
+### 3/11/2022
 ------
 #### Taino - 
 Worked On: <br>
